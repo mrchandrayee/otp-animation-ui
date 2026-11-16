@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b12">
+  <title>OTP Animation UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>OTP Animation UI</h1>
+
+    <section class="demo-frame" aria-label="OTP verification demo">
+      <div class="otp-card">
+        <h2>Verification</h2>
+        <p class="subtitle">Enter the 4-digit code sent to you</p>
+
+        <div class="input-group" id="input-group" aria-label="Four digit verification code">
+          <input type="text" inputmode="numeric" maxlength="1" class="otp-input" aria-label="First digit" autofocus>
+          <input type="text" inputmode="numeric" maxlength="1" class="otp-input" aria-label="Second digit">
+          <input type="text" inputmode="numeric" maxlength="1" class="otp-input" aria-label="Third digit">
+          <input type="text" inputmode="numeric" maxlength="1" class="otp-input" aria-label="Fourth digit">
+        </div>
+
+        <div class="loader" aria-hidden="true"></div>
+
+        <div class="status-message" id="status-message" role="status" aria-live="polite">
+          <div id="status-icon"></div>
+          <span id="status-text"></span>
+        </div>
+
+        <div class="actions">
+          <button type="button" id="success-btn">Success</button>
+          <button type="button" id="fail-btn">Fail</button>
+          <button type="button" id="reset-btn">Reset</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="comment-pill">Comment "OTP" for code</div>
+
+    <section class="source-panel" aria-label="HTML source preview">
+      <pre><code><span class="tag">&lt;div</span> <span class="attr">class</span>=<span class="str">"otp-container"</span> <span class="attr">id</span>=<span class="str">"otp-container"</span><span class="tag">&gt;</span>
+  <span class="tag">&lt;div</span> <span class="attr">class</span>=<span class="str">"input-group"</span> <span class="attr">id</span>=<span class="str">"input-group"</span><span class="tag">&gt;</span>
+    <span class="tag">&lt;input</span> <span class="attr">type</span>=<span class="str">"text"</span> <span class="attr">maxlength</span>=<span class="str">"1"</span> <span class="attr">class</span>=<span class="str">"otp-input"</span> <span class="attr">autofocus</span><span class="tag">&gt;</span>
+    <span class="tag">&lt;input</span> <span class="attr">type</span>=<span class="str">"text"</span> <span class="attr">maxlength</span>=<span class="str">"1"</span> <span class="attr">class</span>=<span class="str">"otp-input"</span><span class="tag">&gt;</span>
+    <span class="tag">&lt;input</span> <span class="attr">type</span>=<span class="str">"text"</span> <span class="attr">maxlength</span>=<span class="str">"1"</span> <span class="attr">class</span>=<span class="str">"otp-input"</span><span class="tag">&gt;</span>
+    <span class="tag">&lt;input</span> <span class="attr">type</span>=<span class="str">"text"</span> <span class="attr">maxlength</span>=<span class="str">"1"</span> <span class="attr">class</span>=<span class="str">"otp-input"</span><span class="tag">&gt;</span>
+  <span class="tag">&lt;/div&gt;</span>
+
+  <span class="tag">&lt;div</span> <span class="attr">class</span>=<span class="str">"loader"</span><span class="tag">&gt;&lt;/div&gt;</span>
+  <span class="tag">&lt;div</span> <span class="attr">class</span>=<span class="str">"status-message"</span> <span class="attr">id</span>=<span class="str">"status-message"</span><span class="tag">&gt;</span>
+    <span class="tag">&lt;div</span> <span class="attr">id</span>=<span class="str">"status-icon"</span><span class="tag">&gt;&lt;/div&gt;</span>
+    <span class="tag">&lt;span</span> <span class="attr">id</span>=<span class="str">"status-text"</span><span class="tag">&gt;&lt;/span&gt;</span>
+  <span class="tag">&lt;/div&gt;</span>
+<span class="tag">&lt;/div&gt;</span></code></pre>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
